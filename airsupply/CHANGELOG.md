@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.0
+
+- Replaced the C `libairmini` dependency with the pure-Rust `airsupply`
+  protocol library (zero OpenSSL).
+- Replaced the Elm UI with vendored htmx 4 (`4.0.2`) and server-rendered HTML.
+- Added nightly therapy data & history (`GetLoggedData` + `GetHistory`), live
+  streaming (`StartStream` + SSE), and 6 read-only MQTT action buttons per
+  machine (`read_now`, `connect`, `disconnect`, `sync_history`, `start_stream`,
+  `stop_stream`).
+- Added the **Phone bridge** pairing flow (`POST /api/pair-client` +
+  `POST /api/upload`) and an optional `8099/tcp` port mapping so the AirSupply
+  Android app can upload therapy data directly over LAN or Tailscale.
+
 ## 0.6.1
 
 - A Lovelace card, installable through HACS as a Dashboard repository: the
