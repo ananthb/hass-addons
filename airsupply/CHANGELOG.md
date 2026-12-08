@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.9.0
+
+- Added OSCAR / SleepHQ data export (`GET /api/export?format=edf|csv|json`)
+  with **Export EDF+ (OSCAR)**, **CSV**, and **JSON** links in the History tab.
+- Polished Phone Bridge uploads: shows a clean **Synced via Phone Bridge**
+  status for phone-uploaded machines without misleading Bluetooth pairing
+  prompts, preserves logged data on empty uploads, sends SSE stop events when
+  phone streaming ends, and exposes `leak_max`, `pressure_average`, and
+  `pressure_peak` via MQTT.
+- Updated the companion HACS Lovelace card with nightly/live stats and
+  optional **Read now** / **Sync history** buttons.
+
 ## 0.8.0
 
 - Replaced the C `libairmini` dependency with the pure-Rust `airsupply`
